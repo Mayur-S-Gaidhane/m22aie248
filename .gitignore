@@ -1,0 +1,17 @@
+# Dataset - 1.2GB, download via Kaggle (see README)
+data/
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

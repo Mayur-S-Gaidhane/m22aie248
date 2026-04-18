@@ -1,0 +1,46 @@
+# ============================================================
+# Speech Emotion Recognition - Requirements
+# Python 3.10 (recommended)
+# ============================================================
+
+# ── Audio processing ─────────────────────────────────────────
+librosa==0.10.1
+soundfile==0.12.1
+
+# ── Numerical & data ─────────────────────────────────────────
+numpy==1.26.4
+pandas==2.0.3
+
+# ── Visualization ────────────────────────────────────────────
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# ── Machine learning ─────────────────────────────────────────
+scikit-learn==1.3.0
+
+# ── Deep learning (TensorFlow - CNN & BiLSTM) ────────────────
+tensorflow==2.13.0
+
+# ── Deep learning (PyTorch - Wav2Vec fine-tuning) ────────────
+# CPU version (default - works on all machines):
+torch==2.6.0
+torchaudio==2.6.0
+torchvision==0.21.0
+
+# NOTE: For GPU support, do NOT install above torch lines.
+# Instead run:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+# Requires NVIDIA GPU + updated drivers
+
+# ── HuggingFace Transformers (Wav2Vec2) ──────────────────────
+transformers==4.40.0
+huggingface-hub==0.23.0
+
+# ── Demo UI ──────────────────────────────────────────────────
+gradio==4.44.0
+
+# ── Dataset download ─────────────────────────────────────────
+kaggle==1.5.16
+
+# ── Utilities ────────────────────────────────────────────────
+tqdm==4.66.1
